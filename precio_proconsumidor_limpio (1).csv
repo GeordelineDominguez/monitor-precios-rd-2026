@@ -1,0 +1,502 @@
+﻿Id,Producto,Tipo,Precio,Mes,Año,Establecimiento
+1,Fresa,Libra,223.0,Enero,2026,supermercados grandes
+2,Leche Líquida dos Pino,Litro,71.0,Enero,2026,supermercados grandes
+3,Huevos don Papito,Cartón 30 Uds,263.8,Enero,2026,supermercados grandes
+4,Uvas Rojas Globe Con Semillas,Libra,163.46,Enero,2026,supermercados grandes
+5,Leche en Polvo Alacta Plus,Lata 800 g.,1153.32,Enero,2026,supermercados grandes
+6,Café Santo Domingo,Funda 12 Sobre 28.35 g.,351.21,Enero,2026,supermercados grandes
+7,Gandules Verdes,Libra,165.85,Enero,2026,supermercados grandes
+8,Aceite de Oliva Goya,Envase 250 ml,345.16,Enero,2026,supermercados grandes
+9,Ají Cubanela,Libra,65.78,Enero,2026,supermercados grandes
+10,Ají Morrón,Libra,89.0,Enero,2026,supermercados grandes
+11,Queso Amarillo,Libra,268.92,Enero,2026,supermercados grandes
+12,Ajo Selecto,Libra,195.2,Enero,2026,supermercados grandes
+13,Habichuelas Pintas Linea Blanca,Funda 800 g.,94.22,Enero,2026,supermercados grandes
+14,Tomate Bugalú,Libra,51.93,Enero,2026,supermercados grandes
+15,Carne de Cerdo Para Guisar,Libra,124.32,Enero,2026,supermercados grandes
+16,Huevos Endy,Cartón 30 Uds,263.6,Enero,2026,supermercados grandes
+17,Leche en Polvo Milex,Sobre 125 g.,108.61,Enero,2026,supermercados grandes
+18,Tomate Ensalada,Libra,53.57,Enero,2026,supermercados grandes
+19,Salami Super Especial Sosua,1.5 Libra,199.43,Enero,2026,supermercados grandes
+20,Queso Blanco de Freír,Libra,249.71,Enero,2026,supermercados grandes
+21,Tilapia Roja,Libra,154.32,Enero,2026,supermercados grandes
+22,Pan Blanco Lumijor,18.5 oz (525g),108.99,Enero,2026,supermercados grandes
+23,Carne de Res No. 7,Libra,202.74,Enero,2026,supermercados grandes
+24,Chinola,Libra,76.77,Enero,2026,supermercados grandes
+25,Berenjenas,Libra,33.08,Enero,2026,supermercados grandes
+26,Avena Quaker,Funda 618 g.,95.92,Enero,2026,supermercados grandes
+27,Habichuelas Pintas Sanjuaneras,Funda 800 g.,122.68,Enero,2026,supermercados grandes
+28,Vinagre Constanza,Envase 17.5 Oz,32.77,Enero,2026,supermercados grandes
+29,Avena Quaker,Funda 285g,54.63,Enero,2026,supermercados grandes
+30,Auyama,Libra,29.36,Enero,2026,supermercados grandes
+31,Leche en Polvo Milex,"Funda, 2,000 g.",1936.65,Enero,2026,supermercados grandes
+32,Ñame,Libra,83.91,Enero,2026,supermercados grandes
+33,Salami Mallita Induveca,1.47 Libra,225.55,Enero,2026,supermercados grandes
+34,Leche Líquida Evaporada Carnation,Lata 312 ml,67.98,Enero,2026,supermercados grandes
+35,Sal Molida Refrisal,Envase 500 g.,46.09,Enero,2026,supermercados grandes
+36,Habichuelas Rojas Sanjuaneras,Funda 400 g.,87.83,Enero,2026,supermercados grandes
+37,Zanahoria,Libra,47.14,Enero,2026,supermercados grandes
+38,Leche en Polvo Rica,"Funda, 1,500 g.",848.99,Enero,2026,supermercados grandes
+39,Leche en Polvo Similac No.1,Lata 400 g.,772.15,Enero,2026,supermercados grandes
+40,Leche en Polvo Nestógeno No.1,Lata 900 g.,873.37,Enero,2026,supermercados grandes
+41,Huevos Marrones,Cartón de 12 Uds,142.71,Enero,2026,supermercados grandes
+42,Bacalao con Espinas Noruego,Libra,240.28,Enero,2026,supermercados grandes
+43,Leche Líquida Listamilk Rica,Litro,77.17,Enero,2026,supermercados grandes
+44,Arroz Selecto Campo,Funda 10 Lb.,460.34,Enero,2026,supermercados grandes
+45,Aceite de soya Crisol,Envase 16 Oz,100.98,Enero,2026,supermercados grandes
+46,Leche en Polvo M 1 Gold,Lata 800g,1398.92,Enero,2026,supermercados grandes
+47,Chuleta Ahumada Corriente con Hueso,Libra,132.28,Enero,2026,supermercados grandes
+48,Pollo Procesado Fresco don Pollo,Libra,84.24,Enero,2026,supermercados grandes
+49,Leche en Polvo Baby m1,Lata 900 g.,885.99,Enero,2026,supermercados grandes
+50,Pollo Fresco,Libra,84.0,Enero,2026,supermercados grandes
+51,Azúcar Crema,Funda 5 Libra,155.43,Enero,2026,supermercados grandes
+52,Leche en Polvo Nido Crecimiento,"Funda, 800 g.",759.61,Enero,2026,supermercados grandes
+53,Margarina Dorina,Tarro 15 Oz,153.0,Enero,2026,supermercados grandes
+54,Arroz Selecto Bisonó Enriquecido,Funda 10Lb.,421.4,Enero,2026,supermercados grandes
+55,Pasta de Tomate Victorina,Lata 8 g.,59.25,Enero,2026,supermercados grandes
+56,Azúcar Blanca,Funda 5 Libra,177.79,Enero,2026,supermercados grandes
+57,Sardina Brunswick en Aceite de Soya,Lata 106gr./ 95 g.,57.98,Enero,2026,supermercados grandes
+58,Harina de Trigo Blanquita,Funda 907 g.,84.36,Enero,2026,supermercados grandes
+59,Leche en Polvo M 1 Gold,Lata 360g,711.17,Enero,2026,supermercados grandes
+60,Leche en Polvo Nido Crecimiento,"Funda, 2200 g.",1678.99,Enero,2026,supermercados grandes
+61,Aceite de soya La Joya,Galón 128 Oz,617.98,Enero,2026,supermercados grandes
+62,Aceite De Soya,Envase 900 ml,125.98,Enero,2026,supermercados grandes
+63,Aceite de soya La Joya,Galón 64 Oz,304.8,Enero,2026,supermercados grandes
+64,Paleta de Cerdo,Libra,137.24,Enero,2026,supermercados grandes
+65,Chocolate Embajador,Caja 10 unid 26g.,116.29,Enero,2026,supermercados grandes
+66,Harina de Maíz Mazorca,Funda 14 Oz,25.77,Enero,2026,supermercados grandes
+67,Harina de Trigo Milano,Funda 907 g.,78.0,Enero,2026,supermercados grandes
+68,Leche Líquida Milex,Litro,96.38,Enero,2026,supermercados grandes
+69,Huevos Marrones,Cartón de 12 Uds,142.98,Febrero,2026,supermercados grandes
+70,Aceite de Oliva Figaro,Envase 250 ml,376.99,Febrero,2026,supermercados grandes
+71,Aceite de soya Crisol,Galón 128 Oz,707.3,Febrero,2026,supermercados grandes
+72,Huevos don Papito,Cartón 30 Uds,263.8,Febrero,2026,supermercados grandes
+73,Uvas Rojas Globe Con Semillas,Libra,149.33,Febrero,2026,supermercados grandes
+74,Repollo,Unidad,105.86,Febrero,2026,supermercados grandes
+75,Costilla de Cerdo,Libra,194.89,Febrero,2026,supermercados grandes
+76,Queso Blanco de Freír,Libra,256.5,Febrero,2026,supermercados grandes
+77,Pasta de Tomate Linda,Lata 900g.,203.49,Febrero,2026,supermercados grandes
+78,Chuleta de Cerdo Fresca,Libra,155.99,Febrero,2026,supermercados grandes
+79,Aceite de soya La Joya,Envase 16 Oz,90.71,Febrero,2026,supermercados grandes
+80,Ají Cubanela,Libra,58.53,Febrero,2026,supermercados grandes
+81,Paleta de Cerdo,Libra,133.74,Febrero,2026,supermercados grandes
+82,Azúcar Blanca,Funda 5 Libra,178.32,Febrero,2026,supermercados grandes
+83,Tomate Ensalada,Libra,50.43,Febrero,2026,supermercados grandes
+84,Zanahoria,Libra,42.85,Febrero,2026,supermercados grandes
+85,Plátano Verde,Unidad,26.92,Febrero,2026,supermercados grandes
+86,Berenjenas,Libra,31.06,Febrero,2026,supermercados grandes
+87,Carne de Cerdo Para Guisar,Libra,125.84,Febrero,2026,supermercados grandes
+88,Agua,Envase 5 litros,110.73,Febrero,2026,supermercados grandes
+89,Tomate Bugalu,Libra,50.0,Febrero,2026,supermercados grandes
+90,Leche Líquida Evaporada Carnation,Lata 312 ml,68.29,Febrero,2026,supermercados grandes
+91,Sardina Paco Fish,Lata7.6 Oz/ 215g.,72.4,Febrero,2026,supermercados grandes
+92,Sopita Maggi,Caja12 uds.,102.71,Febrero,2026,supermercados grandes
+93,Ajo Selecto,04 Cabeza,87.84,Febrero,2026,supermercados grandes
+94,Papa Blanca,Libra,43.0,Febrero,2026,supermercados grandes
+95,Vinagre Constanza,Envase 17.5 Oz,33.32,Febrero,2026,supermercados grandes
+96,Ñame,Libra,82.77,Febrero,2026,supermercados grandes
+97,Leche en Polvo Similac No.1,Lata 400 g.,771.33,Febrero,2026,supermercados grandes
+98,Leche en Polvo Rica,"Funda, 2,200 g.",1222.1,Febrero,2026,supermercados grandes
+99,Arroz Selecto Marca Blanca,Funda 10 Lb.,331.24,Febrero,2026,supermercados grandes
+100,Leche en Polvo M 1 Gold,Lata 360g,706.99,Febrero,2026,supermercados grandes
+101,Batata,Libra,33.93,Febrero,2026,supermercados grandes
+102,Cebolla Roja,Libra,56.5,Febrero,2026,supermercados grandes
+103,Aceite de soya La Joya,Galón 128 Oz,614.38,Febrero,2026,supermercados grandes
+104,Chinola,Libra,75.33,Febrero,2026,supermercados grandes
+105,Leche en Polvo Kanny Instantánea,Funda 1500 g.,1114.0,Febrero,2026,supermercados grandes
+106,Auyama,Libra,29.14,Febrero,2026,supermercados grandes
+107,Leche en Polvo Nido Crecimiento,"Funda, 325 g.",311.19,Febrero,2026,supermercados grandes
+108,Arroz Selecto Campo,Funda 10 Lb.,458.89,Febrero,2026,supermercados grandes
+109,Leche en Polvo Milex Instantánea,"Funda, 800 g.",834.54,Febrero,2026,supermercados grandes
+110,Yautía Blanca,Libra,80.29,Febrero,2026,supermercados grandes
+111,Ajo Selecto,Libra,200.54,Febrero,2026,supermercados grandes
+112,Leche Líquida la Vaquita,Litro,69.35,Febrero,2026,supermercados grandes
+113,Avena Quaker,Funda 618 g.,97.54,Febrero,2026,supermercados grandes
+114,Yuca,Libra,40.07,Febrero,2026,supermercados grandes
+115,Harina de Trigo Milano,Funda 907 g.,78.88,Febrero,2026,supermercados grandes
+116,Avena Americana,Funda 590 g.,89.08,Febrero,2026,supermercados grandes
+117,Leche en Polvo Baby m1,Lata 900 g.,888.53,Febrero,2026,supermercados grandes
+118,Arroz Selecto Pimco Premium,Funda 10 Lb.,438.09,Febrero,2026,supermercados grandes
+119,Leche en Polvo Milex,Sobre 125 g.,109.65,Febrero,2026,supermercados grandes
+120,Leche en Polvo Milex,"Funda, 1,000 g.",940.71,Febrero,2026,supermercados grandes
+121,Leche en Polvo Nido Crecimiento,"Funda, 800 g.",760.49,Febrero,2026,supermercados grandes
+122,Salami Super Especial Sosua,1.5 Libra,199.36,Febrero,2026,supermercados grandes
+123,Aceite de soya Crisol,Galón 64 Oz,402.22,Febrero,2026,supermercados grandes
+124,Sal Molida Refrisal,Funda 454 g,14.99,Febrero,2026,supermercados grandes
+125,Azúcar Blanca,Funda 5 Libra,215.76,Febrero,2026,supermercados grandes
+126,Arenque con Espinas,Libra,233.15,Febrero,2026,supermercados grandes
+127,Sardina Brunswick en Aceite de Soya,Lata 106gr./ 95 g.,48.59,Febrero,2026,supermercados grandes
+128,Guineos Verdes,Libra,20.19,Febrero,2026,supermercados grandes
+129,Pan de Agua,Funda 10 Uds.,56.12,Marzo,2026,supermercados grandes
+130,Uvas Rojas Globe Con Semillas,Libra,153.67,Marzo,2026,supermercados grandes
+131,Aceite de Oliva Goya,Envase 250 ml,353.49,Marzo,2026,supermercados grandes
+132,Huevos Endy,Cartón 30 Uds,254.75,Marzo,2026,supermercados grandes
+133,Leche en Polvo Milex,"Funda, 2,000 g.",1933.53,Marzo,2026,supermercados grandes
+134,Arenque con Espinas,Libra,185.62,Marzo,2026,supermercados grandes
+135,Carne de Res No. 7,Libra,213.49,Marzo,2026,supermercados grandes
+136,Aceite de soya La Joya,Galón 128 Oz,614.38,Marzo,2026,supermercados grandes
+137,Leche en Polvo M 1 Gold,Lata 360g,710.32,Marzo,2026,supermercados grandes
+138,Arroz Selecto Campo,Funda 10 Lb.,460.5,Marzo,2026,supermercados grandes
+139,Gandules Verdes,Libra,172.71,Marzo,2026,supermercados grandes
+140,Plátano Verde,Unidad,21.69,Marzo,2026,supermercados grandes
+141,Arroz Selecto Marca Blanca,Funda 10 Lb.,331.45,Marzo,2026,supermercados grandes
+142,Tomate Ensalada,Libra,49.85,Marzo,2026,supermercados grandes
+143,Agua,Envase 5 Litro,105.42,Marzo,2026,supermercados grandes
+144,Margarina Manicera,Tarro 15 Oz,110.6,Marzo,2026,supermercados grandes
+145,Habichuelas Rojas Giselle,Funda 400 g.,89.13,Marzo,2026,supermercados grandes
+146,Carne Molida de Primera Regular,Libra,187.08,Marzo,2026,supermercados grandes
+147,Cebolla Blanca y/o Amarilla,Libra,54.14,Marzo,2026,supermercados grandes
+148,Pasta de Tomate Linda,Lata 900g.,204.15,Marzo,2026,supermercados grandes
+149,Habichuelas Pintas Sanjuaneras,Funda 800 g.,120.55,Marzo,2026,supermercados grandes
+150,Ajo Selecto,Libra,199.69,Marzo,2026,supermercados grandes
+151,Piña,Unidad,109.83,Marzo,2026,supermercados grandes
+152,Sardina Brunswick en Aceite de Soya,Lata 106gr./ 95 g.,56.93,Marzo,2026,supermercados grandes
+153,Pan Integral Lumijor,Funda 19 oz (550g),128.1,Marzo,2026,supermercados grandes
+154,Ajo Selecto,04 Cabeza,87.66,Marzo,2026,supermercados grandes
+155,Zanahoria,Libra,39.29,Marzo,2026,supermercados grandes
+156,Habichuelas Rojas Sanjuaneras,Funda 800 g.,166.88,Marzo,2026,supermercados grandes
+157,Salami Super Especial Sosua,1.5 Libra,196.98,Marzo,2026,supermercados grandes
+158,Batata,Libra,32.92,Marzo,2026,supermercados grandes
+159,Espaguetis Milano,Funda 400 g.,40.76,Marzo,2026,supermercados grandes
+160,Paleta de Cerdo,Libra,128.24,Marzo,2026,supermercados grandes
+161,Leche Líquida Evaporada Carnation,Lata 290 ml,62.07,Marzo,2026,supermercados grandes
+162,Habichuelas Rojas Sanjuaneras,Funda 400 g.,88.24,Marzo,2026,supermercados grandes
+163,Lechosa Hawaiana,Libra,21.38,Marzo,2026,supermercados grandes
+164,Guineos Verdes,Libra,17.8,Marzo,2026,supermercados grandes
+165,Sal Molida Refrisal,Envase 500 g.,46.67,Marzo,2026,supermercados grandes
+166,Pollo Fresco,Libra,84.16,Marzo,2026,supermercados grandes
+167,Azúcar Blanca,Funda 5 Libra,183.77,Marzo,2026,supermercados grandes
+168,Leche en Polvo Milex,"Funda, 1,000 g.",940.87,Marzo,2026,supermercados grandes
+169,Auyama,Libra,28.42,Marzo,2026,supermercados grandes
+170,Leche en Polvo Nido Crecimiento,"Funda, 800 g.",759.71,Marzo,2026,supermercados grandes
+171,Pan Blanco Lumijor,18.5 oz (525g),109.09,Marzo,2026,supermercados grandes
+172,Yautía Blanca,Libra,80.07,Marzo,2026,supermercados grandes
+173,Chocolate Embajador,Caja 10 unid 26g.,115.79,Marzo,2026,supermercados grandes
+174,Leche en Polvo Alacta Plus,Lata 800 g.,1164.89,Marzo,2026,supermercados grandes
+175,Leche en Polvo Milex,Funda 360 g.,371.65,Marzo,2026,supermercados grandes
+176,Yuca,Libra,40.0,Marzo,2026,supermercados grandes
+177,Café Santo Domingo,Funda Libra,417.64,Marzo,2026,supermercados grandes
+178,Pasta de Tomate Victorina,Lata 8 g.,59.54,Marzo,2026,supermercados grandes
+179,Ñame,Libra,82.33,Marzo,2026,supermercados grandes
+180,Leche en Polvo Nido Crecimiento,"Funda, 2200 g.",1679.74,Marzo,2026,supermercados grandes
+181,Leche en Polvo Milex,"Funda, 1,500 g.",1455.24,Marzo,2026,supermercados grandes
+182,Leche en Polvo Milex,Sobre 125 g.,109.74,Marzo,2026,supermercados grandes
+183,Margarina Dorina,Tarro 15 Oz,155.38,Marzo,2026,supermercados grandes
+184,Aceite De Soya,Envase 900 ml,128.48,Marzo,2026,supermercados grandes
+185,Aceite de soya La Joya,Galón 64 Oz,307.44,Marzo,2026,supermercados grandes
+186,Aceite de soya Crisol,Envase 16 Oz,102.8,Marzo,2026,supermercados grandes
+187,Salami Mallita Induveca,1.47 Libra,227.45,Marzo,2026,supermercados grandes
+188,Pasta de Tomate la Famosa,Lata 8 g.,64.32,Marzo,2026,supermercados grandes
+189,Leche en Polvo Milex Instantánea,"Funda, 800 g.",835.35,Marzo,2026,supermercados grandes
+190,Leche en Polvo Milex Kinder,Funda 800 g.,838.76,Marzo,2026,supermercados grandes
+191,Leche en Polvo Baby m1,Lata 900 g.,888.53,Marzo,2026,supermercados grandes
+192,Cebolla Roja,Libra,55.07,Marzo,2026,supermercados grandes
+193,Ají Cubanela,Libra,46.36,Enero,2026,supermercados pequeños
+194,Ají Morrón,Libra,74.29,Enero,2026,supermercados pequeños
+195,Queso Blanco de Freír,Libra,215.83,Enero,2026,supermercados pequeños
+196,Habichuelas Roja Linea Blanca,Funda 800 g.,164.87,Enero,2026,supermercados pequeños
+197,Zanahoria,Libra,53.79,Enero,2026,supermercados pequeños
+198,Azúcar Blanca,Funda 5 Libra,218.12,Enero,2026,supermercados pequeños
+199,Habichuelas Pinta Linea Blanca,Funda 800 g.,109.28,Enero,2026,supermercados pequeños
+200,Berenjenas Morada,Libra,31.17,Enero,2026,supermercados pequeños
+201,Chuleta Ahumada Corriente con Hueso,Libra,146.14,Enero,2026,supermercados pequeños
+202,Gandules Verdes,Libra,169.88,Enero,2026,supermercados pequeños
+203,Tomate Ensalada,Libra,52.14,Enero,2026,supermercados pequeños
+204,Azúcar Crema,Funda 5 Libra,168.76,Enero,2026,supermercados pequeños
+205,Leche Líquida Evaporada Carnation,135 ml,47.25,Enero,2026,supermercados pequeños
+206,Ajo Selecto,Libra,187.64,Enero,2026,supermercados pequeños
+207,Ñame,Libra,82.13,Enero,2026,supermercados pequeños
+208,Habichuelas Pintas Sanjuaneras,Funda 800 g.,116.39,Enero,2026,supermercados pequeños
+209,Cebolla Roja,Libra,58.5,Enero,2026,supermercados pequeños
+210,Vinagre Constanza,Envase 17.5 Oz,30.99,Enero,2026,supermercados pequeños
+211,Chocolate Embajador,Caja 10 Uds. / 26 g.,116.79,Enero,2026,supermercados pequeños
+212,Café Santo Domingo,Funda 12 Sobre 28.35 g.,363.17,Enero,2026,supermercados pequeños
+213,Salami Mallita Induveca,1.47 Libra,228.55,Enero,2026,supermercados pequeños
+214,Leche Líquida Listamilk Rica,Litro,80.85,Enero,2026,supermercados pequeños
+215,Pollo Fresco,Libra,92.68,Enero,2026,supermercados pequeños
+216,Sal Molida Refrisal,Envase 500 g.,42.41,Enero,2026,supermercados pequeños
+217,Sardina Brunswick en Aceite de Soya,Lata 106gr./ 95 g.,49.09,Enero,2026,supermercados pequeños
+218,Gandules Verdes,Libra,174.11,Febrero,2026,supermercados pequeños
+219,Habichuelas Roja Sanjuaneras,Funda 800 g.,161.47,Febrero,2026,supermercados pequeños
+220,Arroz Selecto Linea Blanca,Funda 10 Libra,354.19,Febrero,2026,supermercados pequeños
+221,Chuleta Ahumada Corriente con Hueso,Libra,143.92,Febrero,2026,supermercados pequeños
+222,Habichuelas Roja Linea Blanca,Funda 800 g.,165.76,Febrero,2026,supermercados pequeños
+223,Azúcar Crema,Funda 5 Libra,166.92,Febrero,2026,supermercados pequeños
+224,Zanahoria,Libra,49.07,Febrero,2026,supermercados pequeños
+225,Ñame,Libra,86.49,Febrero,2026,supermercados pequeños
+226,Sardina de Tomate Paco Fish en Salsa de Tomate,Lata7.6 Oz/ 215 g.,69.58,Febrero,2026,supermercados pequeños
+227,Batata,Libra,33.49,Febrero,2026,supermercados pequeños
+228,Pan Sobao,Funda 10 Uds.,64.8,Febrero,2026,supermercados pequeños
+229,Pasta De Tomate la Famosa,Lata 8 g.,60.61,Febrero,2026,supermercados pequeños
+230,Plátano Barahoneros,Unidad,30.21,Febrero,2026,supermercados pequeños
+231,Arroz Selecto Campo,Libra,49.05,Febrero,2026,supermercados pequeños
+232,Papa Blanca,Libra,47.69,Febrero,2026,supermercados pequeños
+233,Auyama,Libra,37.79,Febrero,2026,supermercados pequeños
+234,Espaguetis Milano,Funda 400 g.,38.41,Febrero,2026,supermercados pequeños
+235,Pollo Fresco,Libra,92.35,Febrero,2026,supermercados pequeños
+236,Vinagre Constanza,Envase 17.5 Oz,31.07,Febrero,2026,supermercados pequeños
+237,Margarina Manicera,Tarro 15 Oz,110.27,Febrero,2026,supermercados pequeños
+238,Harina de Maíz Mazorca,Funda 14 Oz,24.99,Febrero,2026,supermercados pequeños
+239,Chocolate Embajador,Caja 10 Uds. / 26 g.,116.72,Febrero,2026,supermercados pequeños
+240,Aceite de Soya Crisol,Envase 16 Oz,89.34,Febrero,2026,supermercados pequeños
+241,Café Santo Domingo,Funda 12 Sobre 28.35 g.,365.49,Febrero,2026,supermercados pequeños
+242,Sal Molida Refrisal,Funda 454 g,14.99,Febrero,2026,supermercados pequeños
+243,Azúcar Blanca,Funda 5 Libra,215.76,Febrero,2026,supermercados pequeños
+244,Arenque con Espinas,Libra,233.15,Febrero,2026,supermercados pequeños
+245,Sal Molida Refrisal,Funda 454 g,14.99,Febrero,2026,supermercados pequeños
+246,Azúcar Blanca,Funda 5 Libra,215.76,Febrero,2026,supermercados pequeños
+247,Arenque con Espinas,Libra,233.15,Febrero,2026,supermercados pequeños
+248,Sardina Brunswick en Aceite de Soya,Lata 106gr./ 95 g.,48.59,Febrero,2026,supermercados pequeños
+249,Guineos Verdes,Libra,20.19,Febrero,2026,supermercados pequeños
+250,Pan de Agua,Funda 10 Uds.,56.12,Febrero,2026,supermercados pequeños
+251,Habichuelas Roja Linea Blanca,Funda 800 g.,153.33,Marzo,2026,supermercados pequeños
+252,Habichuelas Roja Sanjuaneras,Funda 800 g.,157.66,Marzo,2026,supermercados pequeños
+253,Zanahoria,Libra,39.23,Marzo,2026,supermercados pequeños
+254,Habichuelas Pinta Linea Blanca,Funda 800 g.,95.82,Marzo,2026,supermercados pequeños
+255,Queso Amarillo Cheddar,Libra,271.77,Marzo,2026,supermercados pequeños
+256,Pan Sobao,Funda 10 Uds.,60.51,Marzo,2026,supermercados pequeños
+257,Papa Blanca,Libra,44.0,Marzo,2026,supermercados pequeños
+258,Margarina Dorina,Tarro 15 Oz,159.78,Marzo,2026,supermercados pequeños
+259,Pan de Agua,Funda 10 Uds.,53.62,Marzo,2026,supermercados pequeños
+260,Carne de Cerdo Para Guisar,Libra,142.5,Marzo,2026,supermercados pequeños
+261,Pierna de Cerdo,Libra,137.89,Marzo,2026,supermercados pequeños
+262,Habichuelas Pintas Sanjuaneras,Funda 800 g.,110.23,Marzo,2026,supermercados pequeños
+263,Pollo Fresco,Libra,90.92,Marzo,2026,supermercados pequeños
+264,Plátano Barahoneros,Unidad,26.21,Marzo,2026,supermercados pequeños
+265,Guineos Verdes,Libra,20.39,Marzo,2026,supermercados pequeños
+266,Avena Quaker,Funda 285g.,58.79,Marzo,2026,supermercados pequeños
+267,Berenjenas Morada,Libra,32.4,Marzo,2026,supermercados pequeños
+268,Carne de Res No. 7,Libra,212.72,Marzo,2026,supermercados pequeños
+269,Queso Blanco de Freír,Libra,228.29,Marzo,2026,supermercados pequeños
+270,Leche Líquida Listamilk Rica,Litro,80.56,Marzo,2026,supermercados pequeños
+271,Ñame,Libra,82.61,Marzo,2026,supermercados pequeños
+272,Cebolla Roja,Libra,61.5,Marzo,2026,supermercados pequeños
+273,Batata,Libra,33.42,Marzo,2026,supermercados pequeños
+274,Huevos Económicos,Cartón 30 Uds,224.72,Marzo,2026,supermercados pequeños
+275,Chuleta Ahumada Corriente con Hueso,Libra,147.14,Marzo,2026,supermercados pequeños
+276,Ajo Selecto,Libra,193.8,Marzo,2026,supermercados pequeños
+277,Sandía Mediana,Unidad,153.57,Enero,2026,mercados
+278,Ají Morrón,Libra,55.71,Enero,2026,mercados
+279,Cilantro,Paq. Grande,70.29,Enero,2026,mercados
+280,Melón Cantaloupe Grande,Unidad,87.14,Enero,2026,mercados
+281,Remolacha,Libra,52.86,Enero,2026,mercados
+282,Tomate Bugalú,Libra,29.86,Enero,2026,mercados
+283,Chinola,Docena,201.43,Enero,2026,mercados
+284,Lechuga en hojas,Libra,40.83,Enero,2026,mercados
+285,Cebolla Roja,Libra,46.43,Enero,2026,mercados
+286,Vainita Larga,Libra,63.33,Enero,2026,mercados
+287,Ají Gustoso Verde,Libra,100.0,Enero,2026,mercados
+288,Rábano,Libra,64.29,Enero,2026,mercados
+289,Cebolla Amarilla Importada,Libra,49.0,Enero,2026,mercados
+290,Res Rotí con Hueso,Libra,205.0,Enero,2026,mercados
+291,Tomate Ensalada,Libra,44.29,Enero,2026,mercados
+292,Aguacate,Unidad,40.0,Enero,2026,mercados
+293,Lechosa Mediana,Unidad,94.29,Enero,2026,mercados
+294,Batata Blanca,Libra,34.29,Enero,2026,mercados
+295,Guandul Verde en Grano,Libra,127.86,Enero,2026,mercados
+296,Res Pecho con Hueso,Libra,139.29,Enero,2026,mercados
+297,Huevos Grandes,Cartón 30 Uds.,201.43,Enero,2026,mercados
+298,Ají Cubanela Verde,Libra,35.0,Enero,2026,mercados
+299,Repollo Blanco,Unidad,120.0,Enero,2026,mercados
+300,Zapote Grande,Unidad,63.57,Enero,2026,mercados
+301,Plátano Mediano,Unidad,27.43,Enero,2026,mercados
+302,Ñame Mina,Libra,77.86,Enero,2026,mercados
+303,Ñame Americano,Libra,55.71,Enero,2026,mercados
+304,Habichuela Blanca Importada,Libra,60.0,Enero,2026,mercados
+305,Berenjenas Morada,Unidad,21.43,Enero,2026,mercados
+306,Auyama Criolla,Libra,38.57,Enero,2026,mercados
+307,Apio,Libra,42.14,Enero,2026,mercados
+308,Plátano Grande,Unidad,33.86,Enero,2026,mercados
+309,Arroz Superior,Libra,35.14,Enero,2026,mercados
+310,Pollo Fresco,Libra,94.57,Enero,2026,mercados
+311,Cilantro,Paq. Grande,67.86,Febrero,2026,mercados
+312,Habichuela Gira Pinta,Libra,49.29,Febrero,2026,mercados
+313,Chuleta de Cerdo Fresca,Libra,132.86,Febrero,2026,mercados
+314,Vainita Larga,Libra,58.57,Febrero,2026,mercados
+315,Papa,Libra,35.29,Febrero,2026,mercados
+316,Zapote Mediano,Unidad,31.86,Febrero,2026,mercados
+317,Ñame Americano,Libra,51.43,Febrero,2026,mercados
+318,Habichuela Yacomelo,Libra,70.0,Febrero,2026,mercados
+319,Ají Morrón,Libra,70.0,Febrero,2026,mercados
+320,Batata Blanca,Libra,28.57,Febrero,2026,mercados
+321,Limón Criollo,Docena,100.0,Febrero,2026,mercados
+322,Habichuela Roja José Beta,Libra,75.0,Febrero,2026,mercados
+323,Ñame Mina,Libra,77.86,Febrero,2026,mercados
+324,Res Pecho con Hueso,Libra,148.57,Febrero,2026,mercados
+325,Arroz Selecto Campo,Libra,37.0,Febrero,2026,mercados
+326,Arroz Selecto,Libra,35.29,Febrero,2026,mercados
+327,Plátano FHIA - 20,Unidad,11.0,Febrero,2026,mercados
+328,Habichuela Negra,Libra,48.57,Febrero,2026,mercados
+329,Zanahoria,Libra,39.29,Febrero,2026,mercados
+330,Yautía Coco,Libra,49.29,Febrero,2026,mercados
+331,Verdurita,Paq. Grande,88.57,Febrero,2026,mercados
+332,Huevos Grandes,Cartón 30 Uds.,202.5,Febrero,2026,mercados
+333,Plátano Mediano,Unidad,21.43,Febrero,2026,mercados
+334,Guandul Verde en Grano,Libra,159.17,Febrero,2026,mercados
+335,Repollo Blanco,Unidad,131.43,Febrero,2026,mercados
+336,Yuca,Libra,35.0,Febrero,2026,mercados
+337,Auyama Criolla,Libra,36.43,Febrero,2026,mercados
+338,Sandía Pequeña,Unidad,128.57,Febrero,2026,mercados
+339,Arroz Superior,Libra,33.25,Febrero,2026,mercados
+340,Plátano Grande,Unidad,27.14,Febrero,2026,mercados
+341,Zapote Grande,Unidad,57.14,Febrero,2026,mercados
+342,Pierna de Cerdo,Libra,137.86,Febrero,2026,mercados
+343,Tomate Ensalada,Libra,42.86,Febrero,2026,mercados
+344,Sandía Mediana,Unidad,200.0,Marzo,2026,mercados
+345,Sandía Pequeña,Unidad,121.43,Marzo,2026,mercados
+346,Mango,Unidad,15.0,Marzo,2026,mercados
+347,Verdurita,Paq. Grande,71.43,Marzo,2026,mercados
+348,Sandía Grande,Unidad,314.29,Marzo,2026,mercados
+349,Lechuga en hojas,Libra,35.0,Marzo,2026,mercados
+350,Coliflor,Libra,55.0,Marzo,2026,mercados
+351,Repollo Blanco,Unidad,114.29,Marzo,2026,mercados
+352,Ñame Mina,Libra,74.29,Marzo,2026,mercados
+353,Puerro,Paq. Grande,140.0,Marzo,2026,mercados
+354,Ají Cubanela Verde,Libra,60.71,Marzo,2026,mercados
+355,Aguacate,Unidad,39.29,Marzo,2026,mercados
+356,Piña Mediana,Unidad,78.33,Marzo,2026,mercados
+357,Coco Seco,Unidad,62.86,Marzo,2026,mercados
+358,Rábano,Libra,69.29,Marzo,2026,mercados
+359,Zanahoria,Libra,30.71,Marzo,2026,mercados
+360,Yautía Blanca,Libra,72.86,Marzo,2026,mercados
+361,Brócolis,Libra,54.29,Marzo,2026,mercados
+362,Habichuela Negra,Libra,49.29,Marzo,2026,mercados
+363,Cilantro,Paq. Grande,65.0,Marzo,2026,mercados
+364,Melón Cantaloupe Mediano,Unidad,65.0,Marzo,2026,mercados
+365,Apio,Libra,35.0,Marzo,2026,mercados
+366,Papa,Libra,31.71,Marzo,2026,mercados
+367,Pollo Fresco,Libra,81.43,Marzo,2026,mercados
+368,Pierna de Cerdo,Libra,136.43,Marzo,2026,mercados
+369,Habichuela Blanca Importada,Libra,58.57,Marzo,2026,mercados
+370,Pepino,Unidad,26.43,Marzo,2026,mercados
+371,Plátano Grande,Unidad,22.86,Marzo,2026,mercados
+372,Lechosa Grande,Unidad,128.57,Marzo,2026,mercados
+373,Plátano FHIA - 20,Unidad,7.67,Marzo,2026,mercados
+374,Yautía Amarilla,Libra,80.0,Marzo,2026,mercados
+375,Tomate Bugalú,Libra,28.57,Marzo,2026,mercados
+376,Yuca,Libra,35.29,Marzo,2026,mercados
+377,Plátano Mediano,Unidad,17.5,Marzo,2026,mercados
+378,Vainita Larga,Libra,64.17,Marzo,2026,mercados
+379,Arroz Selecto Campo,Libra,37.83,Marzo,2026,mercados
+380,Ají Gustoso Verde,Libra,90.71,Marzo,2026,mercados
+381,Berenjenas Morada,Unidad,23.57,Marzo,2026,mercados
+382,Chuleta de Cerdo Fresca,Libra,132.86,Marzo,2026,mercados
+383,Lechosa Mediana,Unidad,86.43,Marzo,2026,mercados
+384,Habichuela Roja José Beta,Libra,76.43,Marzo,2026,mercados
+385,Batata Blanca,Libra,26.14,Marzo,2026,mercados
+386,Cebolla Roja,Libra,52.86,Marzo,2026,mercados
+387,Piña Grande,Unidad,121.43,Marzo,2026,mercados
+388,Tayota,Unidad,22.86,Marzo,2026,mercados
+389,Guineo Maduro,Unidad,6.93,Marzo,2026,mercados
+390,Ajo Primera,Libra,166.43,Marzo,2026,mercados
+391,Arroz Selecto,Libra,36.71,Marzo,2026,mercados
+392,Habichuela Yacomelo,Libra,74.29,Marzo,2026,mercados
+393,Auyama Criolla,Libra,37.14,Marzo,2026,mercados
+394,Limón Criollo,Docena,156.0,Marzo,2026,mercados
+395,Aceite de Soya Crisol,Galón 128 Oz,594.58,Enero,2026,almacenes
+396,Queso Amarillo,Libra,188.26,Enero,2026,almacenes
+397,Café Santo Domingo,Funda de 12 Sobre,343.7,Enero,2026,almacenes
+398,Aceite Crisol,Galón 64 Oz,309.6,Enero,2026,almacenes
+399,Huevos Económicos,Cartón 30 Uds,203.75,Enero,2026,almacenes
+400,Sobre de Sopa Maggi,Unidad,37.29,Enero,2026,almacenes
+401,Espaguetis Milano,Funda 400 G.,44.79,Enero,2026,almacenes
+402,Azúcar Blanca,Libra,42.42,Enero,2026,almacenes
+403,Chocolate Embajador,Caja 10 Unidad,114.58,Enero,2026,almacenes
+404,Agua Envase,16 oz unidad,12.95,Enero,2026,almacenes
+405,Leche Líquida Evaporada Carnation,Lata 312 ml,74.4,Enero,2026,almacenes
+406,Café Santo Domingo,Libra,411.2,Enero,2026,almacenes
+407,Leche en Polvo Milex,"Sobre, 125 g.",90.56,Enero,2026,almacenes
+408,Cebolla Roja,Libra,53.6,Enero,2026,almacenes
+409,Arroz Campo,Libra,49.72,Enero,2026,almacenes
+410,Aceite Crisol,Envase 8 Oz,51.0,Enero,2026,almacenes
+411,Maíz la Famosa sin Coco,Lata 15 Oz,86.0,Enero,2026,almacenes
+412,Vinagre Constanza,Envase 17.5 Oz,35.43,Enero,2026,almacenes
+413,Leche Líquida Listamilk,Litro,86.52,Enero,2026,almacenes
+414,Avena Quaker,Funda 618 g,94.6,Enero,2026,almacenes
+415,Leche Líquida Evaporada Carnation,Lata 136 ml,60.2,Enero,2026,almacenes
+416,Arenque con Espinas,Libra,202.95,Febrero,2026,almacenes
+417,Leche Líquida Evaporada Carnation,Lata 136 ml,55.95,Febrero,2026,almacenes
+418,Sardina Brunswick en Aceite de Soya,Lata 106 g.,50.63,Febrero,2026,almacenes
+419,Sardina Paco Fish Roja en Salsa de Tomate,Lata7.6 Oz/ 215 g.,65.45,Febrero,2026,almacenes
+420,Sal Molida Refrisal,Envase 500 g.,38.18,Febrero,2026,almacenes
+421,Ajo   Super Selecto,Libra,177.0,Febrero,2026,almacenes
+422,Chocolate Embajador,Caja 10 Unidad,115.8,Febrero,2026,almacenes
+423,Sal Molida Refrisal,Funda 454 g,15.6,Febrero,2026,almacenes
+424,Arroz Selecto Suelto,Libra,36.63,Febrero,2026,almacenes
+425,Arroz Selecto la Garza,Libra,43.68,Febrero,2026,almacenes
+426,Leche Líquida Listamilk,Litro,85.94,Febrero,2026,almacenes
+427,Leche en Polvo Milex,"Sobre, 125 g.",89.74,Febrero,2026,almacenes
+428,Arroz Campo,Libra,49.36,Febrero,2026,almacenes
+429,Arenque con Espinas,Libra,208.24,Marzo,2026,almacenes
+430,Queso Amarillo,Libra,188.48,Marzo,2026,almacenes
+431,Aceite de Soya Crisol,Galón 128 Oz,614.62,Marzo,2026,almacenes
+432,Aceite Crisol,Galón 64 Oz,312.27,Marzo,2026,almacenes
+433,Ajo   Super Selecto,Libra,179.2,Marzo,2026,almacenes
+434,Habichuelas Blancas,Libra,62.38,Marzo,2026,almacenes
+435,Queso Blanco,Libra,151.3,Marzo,2026,almacenes
+436,Salami Mallita Induveca,Libra,144.57,Marzo,2026,almacenes
+437,Sardina Brunswick en Aceite de Soya,Lata 106 g.,49.57,Marzo,2026,almacenes
+438,Leche Líquida Evaporada Carnation,Lata 136 ml,58.41,Marzo,2026,almacenes
+439,Habichuelas Yacomelo,Libra,72.24,Marzo,2026,almacenes
+440,Sal Molida Refrisal,Envase 500 g.,37.38,Marzo,2026,almacenes
+441,Leche Líquida Listamilk,Litro,87.41,Marzo,2026,almacenes
+442,Cebolla Roja,Libra,57.4,Marzo,2026,almacenes
+443,Leche Líquida Evaporada Carnation,Lata 312 ml,74.32,Marzo,2026,almacenes
+444,Pasta de Tomate Victorina,Sobre 57 g.,15.0,Marzo,2026,almacenes
+445,Harina Blanca Trigo,Libra,30.52,Marzo,2026,almacenes
+446,Espaguetis Milano,Funda 400 G.,43.88,Marzo,2026,almacenes
+447,Sal Molida Refrisal,Funda 454 g,15.0,Marzo,2026,almacenes
+448,Tomate Ensalada,Libra,49.61,Enero,2026,colmados
+449,Zanahoria,Libra,53.13,Enero,2026,colmados
+450,Guandules la Famosa sin Coco,Lata 15 Oz.,109.89,Enero,2026,colmados
+451,Habichuelas Rojas,Libra,80.28,Enero,2026,colmados
+452,Chuleta Ahumada,Libra,146.63,Enero,2026,colmados
+453,Azúcar Blanca,Libra,49.06,Enero,2026,colmados
+454,Yautía Blanca,Libra,86.67,Enero,2026,colmados
+455,Leche en Polvo Milex,"Sobre, 125 g.",97.84,Enero,2026,colmados
+456,Pasta de Tomate Victorina,Sobre 57 g.,15.96,Enero,2026,colmados
+457,Café Santo Domingo,Sobre,34.3,Enero,2026,colmados
+458,Arroz al Granel,Libra,40.23,Enero,2026,colmados
+459,Harina de Maíz Mazorca,Libra,28.22,Enero,2026,colmados
+460,Leche Líquida Listamilk Rica,Litro,94.59,Enero,2026,colmados
+461,Sopita Maggi,Unidad,9.18,Enero,2026,colmados
+462,Pan Sobao,Unidad,7.64,Enero,2026,colmados
+463,Arenque con Espinas,Libra,215.31,Febrero,2026,colmados
+464,Ñame,Libra,53.94,Febrero,2026,colmados
+465,Bacalao con Espinas Noruego,Libra,275.0,Febrero,2026,colmados
+466,Yautía Blanca,Libra,86.0,Febrero,2026,colmados
+467,Pasta de Tomate,Lata 8 Oz.,54.5,Febrero,2026,colmados
+468,Queso Blanco de Freír,Libra,176.78,Febrero,2026,colmados
+469,Batata,Libra,29.88,Febrero,2026,colmados
+470,Plátano Verde,Unidad,30.56,Febrero,2026,colmados
+471,Guandules la Famosa sin Coco,Lata 15 Oz.,111.0,Febrero,2026,colmados
+472,Salami Mallita Induveca,Libra,153.82,Febrero,2026,colmados
+473,Habichuelas Pintas,Libra,64.36,Febrero,2026,colmados
+474,Habichuelas Rojas,Libra,83.57,Febrero,2026,colmados
+475,Leche Líquida Evaporada Carnation,Lata 312 ml,84.0,Febrero,2026,colmados
+476,Sardina Paco Fish en Salsa de Tomate,Lata 7.06 Oz /215 gr.,68.98,Febrero,2026,colmados
+477,Leche en Polvo Milex,"Sobre, 125 g.",96.92,Febrero,2026,colmados
+478,Yuca,Libra,38.43,Febrero,2026,colmados
+479,Espaguetis Milano,Libra,48.12,Febrero,2026,colmados
+480,Vinagre Constanza,Envase 17.5 Oz,39.0,Febrero,2026,colmados
+481,Café Santo Domingo,Sobre,34.2,Febrero,2026,colmados
+482,Pollo Fresco,Libra,94.81,Febrero,2026,colmados
+483,Leche Líquida Listamilk Rica,Litro,95.36,Febrero,2026,colmados
+484,Arroz Selecto Campo,Libra,53.88,Febrero,2026,colmados
+485,Arroz al Granel,Libra,40.6,Febrero,2026,colmados
+486,Guineo Verde,Unidad,7.85,Febrero,2026,colmados
+487,Sardina Brunswick en aceite de Soya,Lata 106 gr./ 95 g.,55.9,Febrero,2026,colmados
+488,Harina de Maíz Mazorca,Libra,28.54,Febrero,2026,colmados
+489,Aceite de Soya Crisol,Envase 8 Oz,55.41,Febrero,2026,colmados
+490,Azúcar Blanca,Libra,49.14,Marzo,2026,colmados
+491,Ajo   Super Selecto,Libra,195.9,Marzo,2026,colmados
+492,Pollo Fresco,Libra,87.33,Marzo,2026,colmados
+493,Plátano Verde,Unidad,27.9,Marzo,2026,colmados
+494,Maíz la Famosa sin Coco,Lata 15 Oz.,93.67,Marzo,2026,colmados
+495,Queso Blanco de Freír,Libra,177.83,Marzo,2026,colmados
+496,Aceite de Soya Crisol,Envase 8 Oz,55.7,Marzo,2026,colmados
+497,Agua Planeta Azul,Envase 5 Galones,98.33,Marzo,2026,colmados
+498,Leche Líquida Listamilk Rica,Litro,95.8,Marzo,2026,colmados
+499,Sardina Brunswick en aceite de Soya,Lata 106 gr./ 95 g.,55.85,Marzo,2026,colmados
+500,Arroz al Granel,Libra,40.87,Marzo,2026,colmados
+501,Azúcar Crema,Libra,39.9,Marzo,2026,colmados
